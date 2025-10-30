@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二次元小站 - 动漫爱好者的角落</title>
+    <style>
+        /* 基础重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 二次元风格配色与字体 */
+        body {
+            background-color: #f9f0ff; /* 淡紫色背景，柔和二次元感 */
+            background-image: 
+                radial-gradient(#ffccee 2px, transparent 2px),
+                radial-gradient(#b3d9ff 2px, transparent 2px); /* 小点点背景，增加灵动性 */
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            font-family: "华康俪金黑", "Comic Sans MS", sans-serif; /* 偏圆润的字体 */
+            color: #5a3d68; /* 深紫色文字 */
+            line-height: 1.7;
+        }
+
+        /* 容器居中 */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 标题样式：二次元风格标题 */
+        .page-title {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 2.5rem;
+            color: #e91e63; /* 亮粉色标题 */
+            text-shadow: 2px 2px 0px #ffcceb; /* 文字阴影，增加立体感 */
+            letter-spacing: 3px; /* 字间距稍大，更活泼 */
+        }
+
+        /* 卡片样式：圆角+柔和阴影，二次元常用 */
+        .anime-card {
+            background-color: white;
+            border-radius: 20px; /* 大圆角，更可爱 */
+            box-shadow: 0 8px 20px rgba(220, 120, 200, 0.2); /* 粉紫色阴影 */
+            padding: 25px;
+            margin-bottom: 30px;
+            transition: transform 0.3s; /* 悬停动画 */
+        }
+
+        .anime-card:hover {
+            transform: translateY(-5px); /* 轻微上浮，增加互动感 */
+        }
+
+        /* 角色图片样式 */
+        .character-img {
+            width: 200px;
+            height: 280px; /* 二次元角色图常用比例 */
+            object-fit: cover; /* 保持图片比例，不拉伸 */
+            border-radius: 15px;
+            border: 5px solid #ffe0f0; /* 粉色边框 */
+            display: block;
+            margin: 0 auto 20px;
+        }
+
+        /* 小标题样式 */
+        .card-title {
+            color: #9c27b0; /* 紫色小标题 */
+            border-left: 5px solid #ff80ab; /* 左侧粉色装饰条 */
+            padding-left: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* 列表样式：二次元风格符号 */
+        .anime-list {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .anime-list li {
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        .anime-list li::before {
+            content: "★"; /* 用星星代替默认列表符号 */
+            color: #ff4081; /* 粉色星星 */
+            position: absolute;
+            left: -20px;
+        }
+
+        /* 链接样式：二次元风格按钮感 */
+        .anime-link {
+            display: inline-block;
+            background-color: #b39ddb; /* 淡紫色背景 */
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px; /* 圆形按钮 */
+            text-decoration: none;
+            margin: 5px 5px 0 0;
+            transition: all 0.3s;
+        }
+
+        .anime-link:hover {
+            background-color: #7e57c2; /* 深一点的紫色 */
+            transform: scale(1.05); /* 轻微放大 */
+        }
+
+        /* 标签样式：用于分类 */
+        .tag {
+            display: inline-block;
+            background-color: #e1bee7;
+            color: #6a1b9a;
+            font-size: 0.8rem;
+            padding: 3px 10px;
+            border-radius: 12px;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 页面标题 -->
+        <h1 class="page-title">✨ 二次元角色小档案 ✨</h1>
+
+        <!-- 角色卡片1 -->
+        <div class="anime-card">
+            <img src="https://picsum.photos/400/560?random=1" alt="二次元角色" class="character-img">
+            <h2 class="card-title">春日野穹</h2>
+            <p><strong>出处：</strong>《缘之空》</p>
+            <p><strong>性格：</strong>外表柔弱，内心敏感，喜欢随身携带黑色兔子玩偶，对哥哥有着强烈的依赖感。</p>
+            <p><strong>标签：</strong>
+                <span class="tag">傲娇</span>
+                <span class="tag">银发</span>
+                <span class="tag">妹妹</span>
+            </p>
+        </div>
+
+        <!-- 推荐动漫列表 -->
+        <div class="anime-card">
+            <h2 class="card-title">🌟 近期推荐动漫</h2>
+            <ul class="anime-list">
+                <li>《进击的巨人》最终季 - 史诗级世界观，巨人之谜的最终解答</li>
+                <li>《辉夜大小姐想让我告白》 - 天才们的恋爱头脑战，轻松搞笑</li>
+                <li>《咒术回战》 - 现代魔法战斗题材，人设与剧情双在线</li>
+                <li>《间谍过家家》 - 伪装家庭的日常与冒险，温馨又有趣</li>
+            </ul>
+        </div>
+
+        <!-- 链接区域 -->
+        <div class="anime-card" style="text-align: center;">
+            <h2 class="card-title">更多二次元资源</h2>
+            <a href="#" class="anime-link">动漫论坛</a>
+            <a href="#" class="anime-link">角色图库</a>
+            <a href="#" class="anime-link">周边商城</a>
+            <a href="#" class="anime-link">番剧时间表</a>
+        </div>
+    </div>
+</body>
+</html>
